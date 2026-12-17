@@ -14,10 +14,10 @@
 | Faculty Guide | Mr Vijay Ganesh, Dr Glenson Toney, Mr Tenson Jose (Dept of ECE) |
 | Team members  
               1)ADRIAN V TORAS 
-              2)RIMSHA FATHIMA
-              3) MOHAMMED TAUHEED
-              4) HENSON PINTO
-              5) HANEEZ K M
+              1)RIMSHA FATHIMA
+              2) MOHAMMED TAUHEED
+              3) HENSON PINTO
+              4) HANEEZ K M
              
 |
 
